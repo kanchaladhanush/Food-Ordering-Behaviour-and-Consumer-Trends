@@ -167,8 +167,8 @@ Food-Ordering-Behaviour-and-Consumer-Trends/
 
 **Kanchala Dhanush**
 
-* GitHub: *Add your GitHub profile link here*
-* LinkedIn: *Add your LinkedIn profile link here*
+* GitHub: https://github.com/kanchaladhanush
+* LinkedIn: https://www.linkedin.com/in/kanchaladhanush-
 * Tableau Public: https://public.tableau.com/app/profile/kanchala.dhanush
 
 ---
